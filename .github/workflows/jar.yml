@@ -40,7 +40,7 @@ jobs:
       - name: Cek ulang dalam mode offline
         run: |
           set -e
-          for s in s1 s2 s3; do scala-cli compile --test probe/$s --server=false --offline; done
+          for s in s1 s2 s3; do scala-cli --power compile --test probe/$s --server=false --offline; done
       - name: Kemas dan terbitkan
         env:
           GH_TOKEN: ${{ github.token }}
